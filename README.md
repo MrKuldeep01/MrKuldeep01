@@ -1,75 +1,127 @@
-# 👋 Hey there, I’m Kuldeep!  
-- <sub>The Dev Intern — Sometimes breaks it, sometimes fixes it 🚀</sub>
----
+# 👋 Hi, I'm Kuldeep Kumar
 
-## 👨‍💻 About Me  
-- 💻 **Interning as a Software Developer** (currently wrestling with bugs that don’t even pay rent 🐛).  
-- 🌱 Learning daily by *“Googling until it works”*.  
-- 🔧 Skilled in **MERN Stack & JavaScript** — basically fluent in talking to compilers (they shout back sometimes).  
-- 🎯 Goal: Keep leveling up like it’s an RPG game. Today: Intern. Tomorrow: boss-fight-ready SDE.  
+### Full Stack Developer | MERN Stack Developer
+
+I enjoy building web applications, solving problems, and learning new technologies. I mainly work with JavaScript and the MERN stack, and I like creating projects that are useful in real-world situations.
 
 ---
 
-## 🛠️ Tech Stack  
-*(or the weapons in my dev magazine)*  
+## 🚀 About Me
 
-- **Core Weapons**: JavaScript ⚡ | React ⚛️ | Node.js 🟩 | MongoDB 🍃 | Express 🚂 | Tailwind CSS 🌬️  
-- **In Side Pocket**: Python 🐍 | Git 🪓 | Linux 🐧  
-- **Tools of Survival**: Postman 📮 | Vercel 🚀 | Netlify 🌍 | Render ☁️ | GitHub 🐙 | Bitbucket 🧺  
-
----
-
-## 🚧 Projects (my dev experiments)  
-- 📰 **Our Mini Media** → A social app clone where posts are editable in real-time.  
-   [Live](https://ourminimedia.vercel.app/) | [Code](https://github.com/MrKuldeep01/megaBlog_React)  
-
-- ✍️ **Mini Media** → Server-side rendered app with auth, CRUD, and EJS magic.  
-   [Live](https://mini-media-twln.onrender.com/) | [Code](https://github.com/mrkuldeep01/miniapp)  
-
-- 👕 **Stitching Shop** → Not your average e-commerce, it connects real humans with tailors.  
-   [Live](https://stitchingshop.netlify.app/) | [Code](https://github.com/mrkuldeep01/stitching_shop)  
+* 💻 Working as a Software Developer.
+* 🎓 MCA Graduate from MDU, Rohtak.
+* 🌱 Learning and improving every day through real projects and development work.
+* 🔧 Experienced with React.js, Node.js, MongoDB, and JavaScript.
+* 🎯 Working towards becoming a strong product-focused software engineer.
 
 ---
 
-## 🏆 Achievements  
-- Sold **4 projects** to clients (yes, someone actually paid me for my code 🤑).  
-- Helped ship a **Voucher Manager** project at college → learned that debugging can sometimes feel like ghost-hunting.  
-- Completed **Namaste JavaScript** by Akshay Saini → now I dream in callbacks & promises 🌙.  
+## 🛠️ Tech Stack
+
+### Frontend
+
+* JavaScript
+* React.js
+* Redux Toolkit
+* HTML
+* CSS
+* Tailwind CSS
+
+### Backend
+
+* Node.js
+* Express.js
+* REST APIs
+
+### Database
+
+* MongoDB
+* Aggregation Pipeline
+* Data Modeling
+
+### Tools
+
+* Git
+* GitHub
+* Bitbucket
+* Postman
+* Linux
+* Vercel
+* Render
+* Netlify
 
 ---
 
-## ⚡ Current Mission  
-- Surviving as an **SDE Intern** (now I know coffee is *not* optional ☕).  
-- Cooking up a **Mobile Shop project** with MERN stack.  
-- Practicing the art of balancing *“Intern tasks”* vs *“personal projects”*. Spoiler: Intern tasks win 😂.  
+## 📂 Projects
+
+### Social-Media
+
+A social media platform with authentication, post management, role-based visibility, and rich text editing.
+
+**Tech Stack:** React.js, Redux Toolkit, Tailwind CSS, Appwrite
+
+* Live: https://ourminimedia.vercel.app/
+* Code: https://github.com/MrKuldeep01/megaBlog_React
 
 ---
 
-## 📬 Contact Me  
-- 📧 [kkharoliya20@gmail.com](mailto:kkharoliya20@gmail.com)  
-- 📄 [Resume](https://drive.google.com/file/d/1zo4-RaUfa69hrKM-qMgA4Ovm0B5VexKr/view?usp=drive_link)  
-- 🕸️ [Portfolio](https://mrportfolioforkuldeep.vercel.app)  
-- 🔗 [LinkedIn](https://www.linkedin.com/in/kuldeep-kharoliya-a4b71a258)  
-- 📸 [Instagram](https://www.instagram.com/trying_code)  
+### Mini-Media
+
+A full-stack application with authentication, CRUD operations, and server-side rendering.
+
+**Tech Stack:** Node.js, Express.js, MongoDB, EJS
+
+* Live: https://mini-media-twln.onrender.com/
+* Code: https://github.com/mrkuldeep01/miniapp
 
 ---
 
-## 🎨 Fun Stuff  
-- 🎧 Code + Music = Zen Mode.  
-- 📝 Debug logs are basically my personal diary.  
-- 🎨 When not coding, I draw stuff with pencils (sometimes straighter lines than my CSS layouts).  
-- 💡 Motto: *If it works on my machine → that’s it, all good.*  
+### Stitching Shop
+
+A web application that helps users explore clothing designs and connect with tailoring services.
+
+**Tech Stack:** HTML, CSS, JavaScript
+
+* Live: https://stitchingshop.netlify.app/
+* Code: https://github.com/mrkuldeep01/stitching_shop
 
 ---
 
-## 📊 GitHub Stats  
-<a href="http://www.github.com/MrKuldeep01"><img src="https://github-readme-stats.vercel.app/api?username=MrKuldeep01&show_icons=true&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" /></a>  
-<a href="http://www.github.com/MrKuldeep01"><img src="https://github-readme-streak-stats.herokuapp.com/?user=MrKuldeep01&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>  
-<a href="https://github.com/MrKuldeep01"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrKuldeep01&langs_count=10&title_color=0891b2&text_color=ffffff&bg_color=1c1917&hide_border=true" /></a>  
+## 🏆 Highlights
+
+* Delivered multiple projects for clients.
+* Worked on real-world business applications.
+* Completed the Namaste JavaScript course by Akshay Saini.
+* Built several full-stack projects using the MERN stack.
 
 ---
 
-⭐ *Fun fact from Uni: Code always works… until we implement it.*  
----  
-### **Just kidding** 😅 — I’m genuinely dedicated to building and contributing to meaningful projects.  
+## 📚 Currently Learning
+
+* Advanced JavaScript
+* Data Structures & Algorithms
+* React Performance Optimization
+* Backend Architecture
+* System Design
+
 ---
+
+## 📬 Connect With Me
+
+* 📧 Email: [kkharoliya20@gmail.com](mailto:kkharoliya20@gmail.com)
+* 💻 GitHub: https://github.com/MrKuldeep01
+* 🔗 LinkedIn: https://www.linkedin.com/in/mr-kumar/
+* 🌐 Portfolio: https://mrportfolioforkuldeep.vercel.app
+
+---
+
+## 🎨 Interests
+
+* Drawing and sketching
+* Listening to music
+* Learning new technologies
+* Building side projects
+
+---
+
+*"Every project teaches something new. I focus on learning, improving, and building better software every day."*
