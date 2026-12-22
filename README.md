@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Kuldeep Kumar
 
-### Software Engineer | Node.js · React · MongoDB · AWS
+### Full Stack Software Engineer | Node.js · React · MongoDB · AWS
 
 I build the backend systems a GST billing platform runs on: reports, data pipelines and secure multi-user access. I take features end to end, from API and data model to web and mobile UI, and use AI tooling to automate repetitive engineering work.
 
@@ -10,7 +10,8 @@ I build the backend systems a GST billing platform runs on: reports, data pipeli
 
 ## 🚀 About Me
 
-* 💼 Software Engineer at [KhataBuddy](https://khatabuddy.com/) (Jun 2025 – present).
+* 💼 [KhataBuddy](https://khatabuddy.com/) — Software Development Intern (Jun–Dec 2025), then Full Stack Developer (Jan 2026–present).
+* Previously a Senior Associate at ICICI Bank (Dec 2024–Jun 2025), processing business loan applications and resolving customer queries.
 * 🎓 MCA (2024) and BCA (2022) from Maharshi Dayanand University, Rohtak.
 * 📍 Rohtak, Haryana, India.
 * 🤖 Using Claude Code, MCP and LLM APIs to automate real engineering work.
@@ -20,12 +21,13 @@ I build the backend systems a GST billing platform runs on: reports, data pipeli
 
 ## 📈 Impact at KhataBuddy
 
-* **1,200+** merged PRs across 4+ codebases (backend, web, mobile, shared libs).
-* **400+** production features and fixes shipped end to end.
-* **40+** business and GST reports on a schema-driven engine: one definition drives the in-app table, PDF and Excel.
-* **90%** smaller audit log storage (1.1 GB → 0.1 GB) by moving raw change data to S3 with non-blocking uploads.
-* Built an automated **data migration pipeline** that onboards customers from other billing software using Claude Code.
-* Built PIN login, subscription plan locking, a reusable sub-user permission system and FCM push notifications.
+* Merged **1,600+ pull requests** and resolved **450+ tickets** across the API, web app, mobile app and shared library.
+* Designed a reporting engine for **40+ business and GST reports**. Each report uses one schema to generate the in-app table, PDF and Excel exports.
+* Reduced audit-log database storage from **1.1 GB to 0.1 GB** by moving raw voucher and ledger changes to Amazon S3.
+* Automated data migration with Claude Code. The pipeline converts customer exports into import-ready files and delivers them through Slack.
+* Built bulk Excel imports for invoices and purchases and wrote bank statement parsers for AU and SBI.
+* Implemented module-level permissions across the API and UI, PIN login, subscription-based access and Firebase Cloud Messaging notifications.
+* Redesigned the online store catalogue and order workflow. Integrated whatsapp-web.js so businesses can send invoices from their own numbers using custom templates.
 
 ---
 
@@ -33,7 +35,7 @@ I build the backend systems a GST billing platform runs on: reports, data pipeli
 
 **Languages:** JavaScript, HTML5, CSS3
 
-**Backend:** Node.js, Express.js, REST APIs, Redis
+**Backend:** Node.js, Express.js, REST APIs, Mongoose, Redis
 
 **Frontend:** React.js, Redux Toolkit, Ant Design, Tailwind CSS
 
@@ -51,9 +53,9 @@ I build the backend systems a GST billing platform runs on: reports, data pipeli
 
 ### ⌨️ TypeGeek
 
-Typing practice on any topic: AI writes a fresh passage, you type it against the clock and get speed and accuracy scores.
+Typing practice on any topic: AI writes a fresh passage, you type it against the clock and get speed and accuracy scores. The app saves your progress.
 
-**Tech Stack:** React, Vite, Tailwind CSS, Gemini AI, Netlify
+**Tech Stack:** React 19, Vite, Tailwind CSS, Gemini AI, Netlify
 
 * Live: https://typegeek.netlify.app/
 * Code: https://github.com/MrKuldeep01/Typing-geeks
